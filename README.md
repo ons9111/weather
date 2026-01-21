@@ -6,4 +6,4 @@ openweathermap.com API ve bootstrap gibi uygulamalardan destek alınmıştır
 
 ## gif
 
-[text](recording-2026-01-21-11-49-48.webm)
+![alt text](recording-2026-01-21-11-49-48-ezgif.com-video-to-gif-converter.gif)
